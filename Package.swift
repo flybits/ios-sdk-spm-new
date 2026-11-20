@@ -10,12 +10,12 @@ let package = Package(
     .library(name: "Core", targets: ["FlybitsSDK", "FlybitsPushSDK", "FlybitsKernelSDK", "FlybitsContextSDK"]),
   ],
   targets: [
-    .binaryTarget(name: "FlybitsSDK", url: "https://sdks.flybits.com/ios/SPM/Flybits/5.2.0/FlybitsSDK.xcframework.zip", checksum: "4916d34b63493b1b7ddf10dbf7de621ec4ed76e78e99d1420fe2973a545b5632"),
-    .binaryTarget(name: "FlybitsPushSDK", url: "https://sdks.flybits.com/ios/SPM/Flybits/5.2.0/FlybitsPushSDK.xcframework.zip", checksum: "accfaf74e0773bc774aaa00bb843fe386aebf8d1cdd5d981cc71b1944e828f71"),
-    .binaryTarget(name: "FlybitsKernelSDK", url: "https://sdks.flybits.com/ios/SPM/Flybits/5.2.0/FlybitsKernelSDK.xcframework.zip", checksum: "b6c1bdc343f3a907a8ab056e661238af391cb94787dc4c9dd9956bcdf872fbe3"),
-    .binaryTarget(name: "FlybitsContextSDK", url: "https://sdks.flybits.com/ios/SPM/Flybits/5.2.0/FlybitsContextSDK.xcframework.zip", checksum: "ef27f87e776673f438b31db424f1dee12afb76bd592ac40affb9c69a3078f148"),
-    .binaryTarget(name: "FlybitsCoreConcierge", url: "https://sdks.flybits.com/ios/SPM/Flybits/5.2.0/FlybitsCoreConcierge.xcframework.zip", checksum: "388691a726adfa57d816b3c040faee73aa4600fb48dbe7342a112face3f4d210"),
-    .binaryTarget(name: "FlybitsConcierge", url: "https://sdks.flybits.com/ios/SPM/Flybits/5.2.0/FlybitsConcierge.xcframework.zip", checksum: "db1e440096499636ac6ceb5c111fe2254327ad682e4e401b44119e2b8e0145d5"),
-    .binaryTarget(name: "FlybitsContextLocationPluginSDK", url: "https://sdks.flybits.com/ios/SPM/Flybits/5.2.0/FlybitsContextLocationPluginSDK.xcframework.zip", checksum: "7a7cfdd882d77cba716678db4c83161a2e386d93088ce23635459c10b953f4eb"),
+    .binaryTarget(name: "FlybitsSDK", url: "https://sdks.flybits.com/ios/SPM/Flybits/5.2.1-rc1/FlybitsSDK.xcframework.zip", checksum: "b2a54097a4b07a7a585e6a63d3ff1e6314f3dc8322a956d78c96281256f022aa"),
+    .binaryTarget(name: "FlybitsPushSDK", url: "https://sdks.flybits.com/ios/SPM/Flybits/5.2.1-rc1/FlybitsPushSDK.xcframework.zip", checksum: "ddaf646b19b3c397ac15c6d5784977cbbd26e5aaf1a7ce5f0478e043975e5bfd"),
+    .binaryTarget(name: "FlybitsKernelSDK", url: "https://sdks.flybits.com/ios/SPM/Flybits/5.2.1-rc1/FlybitsKernelSDK.xcframework.zip", checksum: "65898126938ed3bcedb2190aae3abbd4dba6375ec9e08fc00af4a6d56f20d097"),
+    .binaryTarget(name: "FlybitsContextSDK", url: "https://sdks.flybits.com/ios/SPM/Flybits/5.2.1-rc1/FlybitsContextSDK.xcframework.zip", checksum: "897be3a19afd963c1cba8647c581d4eb180f296ebf86ea6c4f1576baf11d868a"),
+    .binaryTarget(name: "FlybitsCoreConcierge", url: "https://sdks.flybits.com/ios/SPM/Flybits/5.2.1-rc1/FlybitsCoreConcierge.xcframework.zip", checksum: "f9660620a80a102cb7e28e637c97c8c946017fffff98aaab22303a917da7f01a"),
+    .binaryTarget(name: "FlybitsConcierge", url: "https://sdks.flybits.com/ios/SPM/Flybits/5.2.1-rc1/FlybitsConcierge.xcframework.zip", checksum: "a7c86f432e805b9bd351c574757e9f3a6f0c8ec771511a3cebdcf8ada539549c"),
+    .binaryTarget(name: "FlybitsContextLocationPluginSDK", url: "https://sdks.flybits.com/ios/SPM/Flybits/5.2.1-rc1/FlybitsContextLocationPluginSDK.xcframework.zip", checksum: "d1af3c1bd5ea0bb92ca81f655de0b7a90b537ecaa6632348f24278fddddac7e9"),
   ]
 )
